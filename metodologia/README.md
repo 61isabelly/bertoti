@@ -61,6 +61,26 @@ O projeto foi desenvolvido pela equipe **Pragma**, com sete integrantes organiza
 
 <h1 align="center"> Índice </h1>
 
+<div align="center">
+  <img src="assets/indice.gif" alt="Apresentação animada do Índice" width="600">
+</div>
+
+<div align="center">
+  <img src="assets/indice-busca.png" alt="Busca de documentos com filtros" width="600">
+</div>
+
+<div align="center">
+  <img src="assets/indice-cadastro.png" alt="Cadastro de documento" width="600">
+</div>
+
+<div align="center">
+  <img src="assets/indice-painel-revisoes.png" alt="Painel de revisões pendentes" width="600">
+</div>
+
+<div align="center">
+  <img src="assets/indice-acesso-restrito.png" alt="Documento sigiloso com acesso restrito" width="600">
+</div>
+
 <p align="center">
   <a href="https://github.com/Pragma-Co/indice" target="_blank">
     <img src="https://img.shields.io/badge/Acesse%20o%20Repositório-white?style=for-the-badge&logo=github&logoColor=black" alt="GitHub Repo"/>
