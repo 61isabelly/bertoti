@@ -12,7 +12,7 @@ Olá! Sou a **Isabelly**, tenho 20 anos e estudo **Banco de Dados na FATEC Jesse
 
 > *Meu irmão também cursou **Banco de Dados** e foi a minha primeira inspiração.*
 
-Ele e eu pegamos gerações diferentes de código e de curso, mas o mesmo cenário: uma área de tecnologia que só se expandia. Ver o caminho dele me ensinou que a FATEC seria quem me guiaria profissionalmente.
+Ele e eu pegamos gerações diferentes de código e de curso, mas o mesmo cenário: uma área de tecnologia que só se expandia. Ao ver o caminho dele, escolhi a FATEC para guiar a minha formação profissional.
 
 <h3 align="center">A escolha por São José dos Campos</h3>
 
@@ -25,6 +25,8 @@ Escolhi a **FATEC de São José dos Campos** sabendo o que isso custava: viajar 
 Venho de um background em **ciência de dados**: gosto de entender o dado de ponta a ponta, de onde ele vem, como se organiza e que decisão ele precisa sustentar. Transito entre dados, código e negócio, o que me permite transformar necessidades reais em soluções que fazem sentido para quem usa.
 
 Desde 2024, cada semestre me trouxe um cliente real e um problema novo, e passei por Python, Java, Docker, Vue e bancos relacionais e NoSQL. Fui desenvolvedora, Scrum Master e, hoje, Product Owner.
+
+Do 1º semestre de 2024 ao 1º de 2026, construí essa trajetória com a equipe **Steam Ducks**. No 2º semestre de 2026, passei para a equipe **Pragma**, onde precisei me reorganizar, me ressocializar e conquistar confiança de novo.
 
 Quero me aprofundar em **back-end e engenharia de dados**, criando sistemas com código confiável o suficiente para sobreviver aos próximos releases; ou pelo menos até a próxima reunião de deploy.
 
@@ -39,11 +41,23 @@ Cada semestre trouxe um desafio novo, então o domínio cresce em degraus. Nota 
 <details>
   <summary><strong>2026-2 · Índice</strong></summary>
 
-No segundo semestre de 2026, desenvolvemos o **Índice**, uma plataforma de gestão e análise inteligente de documentos técnicos de engenharia (um EDMS), criada para a **Akaer**, empresa de engenharia e tecnologia que atua nos setores aeroespacial, de defesa e industrial. O projeto foi **concluído e entregue**, organizado em três sprints entre setembro e novembro: ingestão e NoSQL, LLM e fluxo de revisão, e segurança e experiência do usuário.
+<p align="justify">
 
-O problema do cliente é conhecido de quem trabalha com documentação técnica: arquivos espalhados, sem padrão de nomenclatura e sem visão clara de qual revisão está vigente. Isso gera tempo perdido, retrabalho e o risco de decidir com base em informação desatualizada. O Índice propõe centralizar o envio dos documentos, padronizar sua identificação, classificá-los com apoio de IA, permitir busca por conteúdo com resumos e proteger o acervo com controle de acesso por perfil e nível de sigilo, em conformidade com a LGPD.
+No segundo semestre de 2026, desenvolvemos o **Índice**, uma plataforma de gestão e análise inteligente de documentos técnicos de engenharia (um EDMS), criada para a **Akaer**, empresa de engenharia e tecnologia que atua nos setores aeroespacial, de defesa e industrial. O projeto foi concluído e entregue em três sprints, entre setembro e novembro.
 
-O projeto foi desenvolvido pela equipe **Pragma**, com sete integrantes organizados em Scrum, e meu papel foi o de **Product Owner**.
+</p>
+
+<p align="justify">
+
+O problema do cliente eram arquivos espalhados, sem padrão de nomenclatura e sem clareza sobre a revisão vigente, o que gerava retrabalho e risco de decisão com informação desatualizada. A solução centraliza e identifica os documentos, classifica com apoio de IA, permite busca por conteúdo com resumos e controla o acesso por perfil e sigilo, conforme a LGPD.
+
+</p>
+
+<p align="justify">
+
+O projeto foi desenvolvido pela equipe **Pragma**, com sete integrantes organizados em Scrum. Meu papel na equipe foi o de **Product Owner**.
+
+</p>
 
 <h1 align="center"> Índice </h1>
 
@@ -130,81 +144,162 @@ Ao longo das três sprints fui a pessoa que **direcionou as dúvidas do MVP**, n
 
 #### Hard Skills
 
-| Área | Competência | Nível |
-|---|---|:---:|
-| **Gestão de produto e engenharia de requisitos** | Product Owner | ★★★★☆ |
-|  | Engenharia de requisitos | ★★★★☆ |
-|  | Product Backlog e user stories | ★★★★★ |
-|  | Critérios de aceite, DoR e DoD | ★★★★★ |
-|  | Jira | ★★★★★ |
-|  | Priorização por valor (valor x esforço) | ★★★★☆ |
-|  | Sprint Goal e Product Goal | ★★★★☆ |
-|  | Entrega incremental em fatias verticais | ★★★★☆ |
-| **Domínio de EDMS e documentos técnicos** | EDMS/GED | ★★★★☆ |
-|  | Controle de revisão e fluxos de aprovação | ★★★★☆ |
-|  | Need-to-know e classificação de sigilo | ★★★★☆ |
-| **Prototipação e design de interface** | Figma | ★★★★☆ |
-|  | Wireframes e componentes | ★★★★☆ |
-|  | Design de fluxos por perfil | ★★★★☆ |
-| **Perfis, permissões e controle de acesso** | Mapeamento de perfis | ★★★★☆ |
-|  | Níveis de sigilo e need-to-know | ★★★★☆ |
-|  | Fluxo de aprovação e revisão | ★★★★☆ |
-|  | Grupos de acesso por área e projeto | ★★★★☆ |
-| **Experiência do usuário e acessos rápidos** | Jornada por perfil | ★★★★☆ |
-|  | Acessos rápidos (favoritos, histórico, notificações) | ★★★★☆ |
-|  | Hierarquia visual de status | ★★★★☆ |
-|  | Priorização guiada por KPI | ★★★★☆ |
-| **Classificação de documentos e IA** | Taxonomia e classificação de documentos | ★★★☆☆ |
-|  | Pré-processamento textual (conceito) | ★★★☆☆ |
-|  | Critérios de qualidade para IA | ★★★☆☆ |
-| **LGPD e segurança da informação** | LGPD | ★★★★☆ |
-|  | Segurança da informação | ★★★★☆ |
-|  | Auditoria e rastreabilidade | ★★★★☆ |
-|  | Modelagem de perfis e permissões | ★★★★☆ |
+##### Gestão de produto e engenharia de requisitos
 
-<details>
-<summary>Como desenvolvi cada área</summary>
+No início, cliente e time tinham expectativas diferentes sobre o que um EDMS deveria entregar. Por isso, antes de falar em funcionalidades, transformei as conversas com a Akaer em problema, métricas, escopo, regras de negócio, requisitos funcionais e não funcionais e critérios de aceite.
 
-**Gestão de produto e engenharia de requisitos**
-Ser Product Owner de um EDMS exigiu transformar conversas com o cliente em requisitos concretos: problema, métricas, escopo, regras de negócio, requisitos funcionais e não funcionais e critérios de aceite.
+Como o projeto tinha apenas três sprints, organizei o backlog por valor e dei a cada ciclo uma meta de negócio. A Sprint 1 ficou com centralizar e encontrar documentos, porque essa era a principal dor do cliente.
 
-**Domínio de EDMS e documentos técnicos**
-Para especificar o produto, precisei aprender como funciona a gestão documental de engenharia: taxonomia, codificação, controle de revisão, fluxo de aprovação e controle de acesso.
+Também refinei as sprints seguintes enquanto o time executava a atual, para que histórias, critérios e dependências estivessem definidos antes de o desenvolvimento precisar deles.
 
-**Prototipação e design de interface**
-Prototipar o estilo visual, as telas e os componentes no Figma deu ao time uma referência única antes da implementação, evitando decisões de design no meio do código.
+**Competências desenvolvidas:**
 
-**Perfis, permissões e controle de acesso**
-Mapear quem vê, edita, revisa e aprova, e transformar isso em níveis de sigilo e grupos, me ensinou a tratar acesso como requisito de produto desde o início.
+- Product Owner (★★★★☆)
+- Engenharia de requisitos (★★★★☆)
+- Product Backlog e user stories (★★★★★)
+- Critérios de aceite, DoR e DoD (★★★★★)
+- Jira (★★★★★)
+- Priorização por valor (valor x esforço) (★★★★☆)
+- Sprint Goal e Product Goal (★★★★☆)
+- Entrega incremental em fatias verticais (★★★★☆)
 
-**Experiência do usuário e acessos rápidos**
-Ligar cada decisão de interface ao KPI do produto, o tempo para achar o documento certo, me ensinou a tratar UX como requisito de negócio e não como acabamento.
+##### Domínio de EDMS e documentos técnicos
 
-**Classificação de documentos e IA**
-Acompanhar a categorização automática no upload mostrou que um modelo só é útil se a taxonomia por trás dele estiver bem definida e validada.
+Para a Akaer, gestão documental envolve controle de revisão, aprovação formal e sigilo, além de guardar arquivos. Como PO, eu precisava entender essas regras para conseguir especificá-las ao time.
 
-**LGPD e segurança da informação**
-Traduzir exigências legais em tarefas implementáveis, como consentimento por cláusula, anonimização e auditoria imutável, e validar o resultado com o mentor, me ensinou a tratar privacidade como requisito desde o início.
+Estudei referências sobre GED e EDMS e um roteiro de implantação, passando por taxonomia, codificação, controle de revisão, fluxo de aprovação e controle de acesso.
 
-</details>
+Depois validei o fluxo de revisão com o cliente, da elaboração à publicação, porque uma regra mal entendida poderia levar alguém a usar um documento desatualizado.
+
+**Competências desenvolvidas:**
+
+- EDMS/GED (★★★★☆)
+- Controle de revisão e fluxos de aprovação (★★★★☆)
+- Need-to-know e classificação de sigilo (★★★★☆)
+
+##### Prototipação e design de interface
+
+Fiz no Figma os wireframes da navbar por perfil, da tabela de documentos, do painel do gestor e dos modais antes da implementação.
+
+A intenção era discutir telas e fluxos enquanto mudar ainda custava pouco. Por isso, o wireframe anexado fazia parte do critério de pronto dos cards de frontend, servindo de referência única para o time e o cliente.
+
+**Competências desenvolvidas:**
+
+- Figma (★★★★☆)
+- Wireframes e componentes (★★★★☆)
+- Design de fluxos por perfil (★★★★☆)
+
+##### Perfis, permissões e controle de acesso
+
+O cliente recomendou controle por perfil e permissão, porque apenas saber que o usuário existe não basta para proteger o acervo. A partir disso, defini os papéis de Funcionário, Autor, Gestor e Administrador.
+
+Registrei que o Autor não é um perfil separado: é o funcionário em relação ao documento que criou. Também associei os grupos de acesso, por área ou projeto, aos níveis de sigilo.
+
+Deixei explícito quem aprova o quê e permiti mais de um gestor por área, para a fila de aprovação não depender de uma única pessoa.
+
+**Competências desenvolvidas:**
+
+- Mapeamento de perfis (★★★★☆)
+- Níveis de sigilo e need-to-know (★★★★☆)
+- Fluxo de aprovação e revisão (★★★★☆)
+- Grupos de acesso por área e projeto (★★★★☆)
+
+##### Experiência do usuário e acessos rápidos
+
+A métrica de sucesso era reduzir o tempo para encontrar um documento relevante, então avaliei as telas pensando no esforço de quem procura.
+
+Mapeei a jornada por perfil, para cada pessoa ver o menu que usa, e pedi destaque aos status Vigente, Em Revisão e Obsoleto, porque confundir versões é um erro caro.
+
+Priorizei ainda trechos destacados na busca, favoritos, histórico recente e notificações de novas versões, que encurtam o caminho até um documento já conhecido ou atualizado.
+
+**Competências desenvolvidas:**
+
+- Jornada por perfil (★★★★☆)
+- Acessos rápidos (favoritos, histórico, notificações) (★★★★☆)
+- Hierarquia visual de status (★★★★☆)
+- Priorização guiada por KPI (★★★★☆)
+
+##### Classificação de documentos e IA
+
+O cliente exigia que o projeto fosse local e seguro, inclusive para projetos de escopo militar. Isso definiu a forma de usar IA: o treinamento da LLM para as categorizações precisava ser processado localmente, sem enviar o conteúdo dos documentos para serviços externos.
+
+A categorização acontece no upload, para que ninguém precise ajustar manualmente cada arquivo. Como uma classificação errada prejudica a busca, priorizei a entrega na Sprint 2 e coloquei o dicionário e a taxonomia homologados como pré-requisito nos cards.
+
+**Competências desenvolvidas:**
+
+- Taxonomia e classificação de documentos (★★★☆☆)
+- Pré-processamento textual (conceito) (★★★☆☆)
+- Critérios de qualidade para IA (★★★☆☆)
+
+##### LGPD e segurança da informação
+
+Segurança era o contexto central do projeto, já que o sistema precisava servir também a documentos de escopo militar. Por isso, o requisito de funcionar localmente veio acompanhado de controle sobre quem encontra e acessa cada arquivo: sem permissão, o documento não deve nem aparecer na busca.
+
+Especifiquei níveis de sigilo e pedidos de acesso com justificativa, avaliados pelo gestor, além de consentimento, anonimização de autoria e auditoria imutável para rastrear o que foi feito.
+
+Como prevenir não elimina o risco, também alinhamos o plano de ação para casos de incidente, para que a resposta não precisasse ser decidida no meio do problema. Validei o documento de segurança com o mentor.
+
+**Competências desenvolvidas:**
+
+- LGPD (★★★★☆)
+- Segurança da informação (★★★★☆)
+- Auditoria e rastreabilidade (★★★★☆)
+- Modelagem de perfis e permissões (★★★★☆)
+
+---
 
 #### Soft Skills
 
-| Competência | Nível | Como apliquei |
-|---|:---:|---|
-| **Negociação e gestão de escopo** | ★★★★☆ | Cliente e time enxergavam o EDMS de formas diferentes, e meu papel foi aproximá-los. Usar roteiros de implantação e perguntas de validação para decidir o que entra agora e o que fica para depois me ensinou que priorizar é também dizer quando. |
-| **Comunicação com stakeholders** | ★★★★★ | Formular perguntas específicas, apresentar alternativas e registrar cada resposta como decisão reduziu ambiguidades antes que chegassem ao código. |
-| **Liderança por clareza** | ★★★★★ | Um DoR explícito, uma dependência visível e um wireframe anexado removeram bloqueios antes que eles aparecessem. Liderei dando contexto ao time, e não ordens. |
-| **Responsabilidade e integridade** | ★★★★★ | Buscar a validação do mentor para o documento de segurança, em vez de assumir que estava tudo coberto, é uma postura que quero levar para qualquer produto que envolva dados sensíveis. |
+##### Negociação e gestão de escopo
+
+Cliente e time enxergavam o EDMS de formas diferentes, e havia mais possibilidades do que cabia em três sprints. Usei roteiros de implantação e perguntas de validação para separar o que era necessário no MVP do que poderia vir depois, justificando a ordem pela dor que cada entrega resolvia.
+
+**Nível:** ★★★★☆
+
+##### Comunicação com stakeholders
+
+Em cada sprint, levei ao cliente dúvidas que mudavam o comportamento do sistema, como o que fazer com uma revisão reprovada ou se a versão vigente continua visível durante uma nova aprovação.
+
+Apresentei alternativas e registrei as respostas como decisões, para o time não precisar supor uma regra durante o desenvolvimento.
+
+**Nível:** ★★★★★
+
+##### Liderança por clareza
+
+Com um time de sete pessoas, uma definição ausente podia parar o trabalho de alguém. Mantive DoR, dependências, wireframes e matriz de riscos visíveis para que cada pessoa soubesse o que podia começar e o que ainda precisava ser resolvido.
+
+**Nível:** ★★★★★
+
+##### Adaptação a um novo time
+
+O Índice foi meu primeiro semestre na equipe Pragma, depois dos projetos com a Steam Ducks. Precisei me reorganizar e ressocializar, conhecendo pessoas com outras formas de trabalhar.
+
+Isso aconteceu enquanto eu assumia o papel de Product Owner. Como ainda estávamos nos conhecendo, registrar prioridades, critérios e dependências ajudava a criar um entendimento comum sem depender de costumes que o grupo ainda não tinha.
+
+**Nível:** ★★★★☆
 
 </details>
 
 <details>
   <summary><strong>2026-1 · SCA</strong></summary>
 
-Em parceria com a empresa **SIATT** (Sistemas Integrados de Alto Teor Tecnológico), referência em sistemas inteligentes de defesa e segurança situada em São José dos Campos, a equipe **Steam Ducks** desenvolveu o **SCA**, um sistema web avançado de controle, auditoria e análise de custos e materiais para projetos de engenharia complexos. O sistema foi construído sobre uma arquitetura de dados robusta em camadas (silver/gold), permitindo a ingestão massiva e estruturada de dados via múltiplos formatos de arquivos CSV, o monitoramento em tempo real das execuções de importação de pipelines, o rastreio de falhas de consistência e a visualização dinâmica de indicadores financeiros em dashboards gerenciais interativos.
+<p align="justify">
 
-O ecossistema consolida rankings avançados de materiais por impacto financeiro e criticidade, custos detalhados por projeto, composição estruturada de orçamentos e histórico auditável de execuções. O backend foi desenvolvido em **Python** utilizando **Django REST Framework (DRF)**, seguindo estritamente o ciclo de desenvolvimento guiado por testes (**TDD** - *Red → Green → Refactor*), enquanto o frontend foi construído com **Vue.js 3** e **TypeScript**, garantindo alta reatividade, robustez nos serviços de API e tipagem estática ponta a ponta.
+No primeiro semestre de 2026, desenvolvemos o **SCA**, um sistema web de controle, auditoria e análise de custos e materiais para projetos de engenharia complexos, criado para a **SIATT**, empresa de sistemas inteligentes de defesa e segurança situada em São José dos Campos. O projeto foi construído com Django REST Framework, Vue.js 3 e TypeScript.
+
+</p>
+
+<p align="justify">
+
+O desafio era importar grandes volumes de dados em vários arquivos CSV e analisar custos sabendo onde cada carga havia falhado. A solução organiza os dados em camadas (silver/gold), valida e monitora as importações, guarda o histórico auditável e apresenta rankings de materiais e custos por projeto em dashboards interativos.
+
+</p>
+
+<p align="justify">
+
+O projeto foi desenvolvido pela equipe **Steam Ducks**, com oito integrantes organizados em Scrum. Meu papel na equipe foi o de **desenvolvedora full stack**.
+
+</p>
 
 <h1 align="center"> SCA </h1>
 
@@ -266,61 +361,103 @@ Para o sistema ter **cara de produto**, criei também a identidade visual do SCA
 
 #### Hard Skills
 
-| Área | Competência | Nível |
-|---|---|:---:|
-| **Python e Django REST Framework** | Python | ★★★★☆ |
-|  | Django REST Framework | ★★★★☆ |
-|  | Selectors e serializers | ★★★★☆ |
-|  | TDD com Pytest | ★★★★☆ |
-| **Arquitetura de dados em camadas e PostgreSQL** | PostgreSQL | ★★★★☆ |
-|  | Arquitetura silver/gold | ★★★★☆ |
-|  | Consultas com filtros dinâmicos e agregações | ★★★★☆ |
-| **Vue.js 3 e TypeScript no Front-end** | Vue.js 3 | ★★★★☆ |
-|  | TypeScript | ★★★★☆ |
-|  | Serviços de API e tratamento de erros | ★★★★☆ |
-| **Testes automatizados, Qualidade e DevOps** | Pytest e Vitest | ★★★★☆ |
-|  | SonarCloud | ★★★☆☆ |
-|  | Docker | ★★★☆☆ |
-|  | Git e GitHub | ★★★★☆ |
-| **Identidade visual** | Identidade visual | ★★★★☆ |
-|  | Design de interface | ★★★★☆ |
+##### Python e Django REST Framework
 
-<details>
-<summary>Como desenvolvi cada área</summary>
+O SCA dependia da carga de 11 tipos de CSV, então um arquivo com problema podia comprometer toda a análise de custos. Desenvolvi do zero os módulos de importação (`imports/`) e monitoramento (`monitoring/`), organizando seletores, serializadores e visões.
 
-**Python e Django REST Framework**
-Desenvolver os módulos de ingestão (`imports/`) e monitoramento (`monitoring/`) do zero me exigiu maestria na organização de seletores, serializadores e visões, mantendo o ecossistema estritamente testado sob TDD.
+Separei erros críticos de avisos operacionais para barrar dados ruins sem travar a carga inteira por um problema menor. Trabalhei com TDD para que cada regra de validação tivesse um teste que a protegesse nas mudanças seguintes.
 
-**Arquitetura de dados em camadas e PostgreSQL**
-Trabalhar com o modelo de dados silver/gold e consultas analíticas otimizadas aprofundou minha capacidade de lidar com ciclos completos de tratamento, agregação e exposição de dados de negócio.
+**Competências desenvolvidas:**
 
-**Vue.js 3 e TypeScript no Front-end**
-Criar serviços tipados e estruturados para consumo de APIs complexas garantiu resiliência a falhas de rede e confiabilidade visual para o operador do sistema.
+- Python (★★★★☆)
+- Django REST Framework (★★★★☆)
+- Selectors e serializers (★★★★☆)
+- TDD com Pytest (★★★★☆)
 
-**Testes automatizados, Qualidade e DevOps**
-Implementação de testes robustos com Pytest e Vitest, compartilhamento de fixtures, integração com SonarCloud e versionamento semântico integrado ao fluxo de CI/CD.
+##### Arquitetura de dados em camadas e PostgreSQL
 
-**Identidade visual**
-Definir a identidade visual do sistema aproximou design e produto: as decisões de cor, forma e tom deram unidade a telas que nasceram de módulos diferentes.
+Os dados chegavam por arquivos e precisavam sustentar decisões sobre custos e materiais. Na arquitetura silver/gold, trabalhei o caminho entre o tratamento, a agregação e a exposição dessas informações.
 
-</details>
+Usei filtros de período, rankings por impacto financeiro e custos consolidados por projeto, para que a análise partisse do mesmo dado que podia ser auditado.
+
+**Competências desenvolvidas:**
+
+- PostgreSQL (★★★★☆)
+- Arquitetura silver/gold (★★★★☆)
+- Consultas com filtros dinâmicos e agregações (★★★★☆)
+
+##### Vue.js 3 e TypeScript no Front-end
+
+Quem operava o sistema precisava saber o que tinha entrado, o que falhou e por quê, sem consultar o banco. Construí a tela de Auditoria com upload, falhas paginadas e histórico de execuções.
+
+Criei serviços tipados para consumir as APIs e tratar erros, porque uma falha de rede não deveria deixar o operador sem entender o que aconteceu.
+
+**Competências desenvolvidas:**
+
+- Vue.js 3 (★★★★☆)
+- TypeScript (★★★★☆)
+- Serviços de API e tratamento de erros (★★★★☆)
+
+##### Testes automatizados, Qualidade e DevOps
+
+Com regras de importação e cálculos que influenciavam a análise, testar apenas o caminho esperado não bastava. Usei Pytest e Vitest, com fixtures compartilhadas, para cobrir também campos nulos, falhas inesperadas e exceções de contrato.
+
+A integração com SonarCloud e o versionamento semântico no fluxo de CI/CD ajudavam a verificar as mudanças antes que se acumulassem.
+
+**Competências desenvolvidas:**
+
+- Pytest e Vitest (★★★★☆)
+- SonarCloud (★★★☆☆)
+- Docker (★★★☆☆)
+- Git e GitHub (★★★★☆)
+
+##### Identidade visual
+
+Importações, auditoria e dashboard nasceram como módulos diferentes, mas eram usados dentro do mesmo produto. Criei a identidade visual do SCA para que cores, formas e linguagem fossem consistentes e quem opera reconhecesse as telas como um único sistema.
+
+**Competências desenvolvidas:**
+
+- Identidade visual (★★★★☆)
+- Design de interface (★★★★☆)
+
+---
 
 #### Soft Skills
 
-| Competência | Nível | Como apliquei |
-|---|:---:|---|
-| **Autonomia e entrega de ponta a ponta** | ★★★★★ | Conduzir módulos inteiros do sistema — desde a concepção do modelo de dados até os componentes visuais de interface — consolidou minha maturidade técnica para entregar valor sem dependências constantes. |
-| **Visão sistêmica em camadas** | ★★★★★ | Acompanhar o ciclo do dado desde a ingestão bruta no banco até a representação visual nos gráficos permitiu manter consistência total nos contratos de API. |
-| **Rigidez com qualidade e cenários limite** | ★★★★☆ | Expandir os testes para cobrir campos nulos, falhas inesperadas e exceções de contrato mudou minha percepção sobre o que realmente significa um software pronto para produção. |
+##### Autonomia e entrega de ponta a ponta
+
+As funcionalidades de ingestão e auditoria passavam pelo banco, pela API e pela interface. Atuei nos dois repositórios e conduzi essas partes juntas, porque entregar só uma camada ainda não permitiria que o operador usasse a funcionalidade.
+
+**Nível:** ★★★★★
+
+##### Visão sistêmica em camadas
+
+Uma mudança no modelo de dados podia afetar a resposta da API e o que aparecia nos gráficos. Acompanhei o caminho desde a ingestão até a tela para manter os contratos consistentes e identificar onde um problema começava.
+
+**Nível:** ★★★★★
 
 </details>
 
 <details>
   <summary><strong>2025-2 · Tráfegou</strong></summary>
 
-O projeto "Tráfegou! – Monitoramento de Tráfego Inteligente" foi desenvolvido pela equipe **Steam Ducks** para atender a uma demanda real da **Prefeitura de São José dos Campos**.
+<p align="justify">
 
-A plataforma consolida um mapa georreferenciado com indicadores relevantes, classifica regiões por níveis de criticidade e automatiza o disparo de alertas (com integração ao bot do Telegram) vinculados a protocolos de ação previamente definidos.
+No segundo semestre de 2025, desenvolvemos o **Tráfegou!**, uma plataforma de monitoramento inteligente de tráfego, criada para atender a uma demanda real da **Prefeitura de São José dos Campos**. O projeto foi construído com Java e Spring Boot no backend e Vue.js no frontend, reunindo em um só lugar as informações sobre o trânsito da cidade.
+
+</p>
+
+<p align="justify">
+
+O desafio era transformar os dados de trânsito em uma leitura rápida de quais regiões e vias exigiam atenção e de como agir em cada caso. A solução consolida um mapa georreferenciado com indicadores, classifica as regiões por nível de criticidade e dispara alertas, com um bot no Telegram, ligados a protocolos de ação.
+
+</p>
+
+<p align="justify">
+
+O projeto foi desenvolvido pela equipe **Steam Ducks**, com oito integrantes organizados em Scrum. Meu papel na equipe foi o de **desenvolvedora**.
+
+</p>
 
 <h1 align="center"> Tráfegou </h1>
 
@@ -392,61 +529,96 @@ Além do código, enfrentei o lado de **DevOps**. Organizei no Confluence como a
 
 #### Hard Skills
 
-| Área | Competência | Nível |
-|---|---|:---:|
-| **Vue.js 3 e TypeScript** | Vue.js 3 | ★★★☆☆ |
-|  | TypeScript | ★★★☆☆ |
-|  | Composables e reatividade | ★★★☆☆ |
-|  | Componentes de dashboard (cards e labels dinâmicos) | ★★★☆☆ |
-| **Java e Spring Boot** | Java | ★★★★☆ |
-|  | Spring Boot | ★★★☆☆ |
-|  | APIs REST | ★★★☆☆ |
-|  | Regras de negócio na camada de service | ★★★☆☆ |
-| **Visualização de dados** | Chart.js e vue-chartjs | ★★★☆☆ |
-|  | Visualização de dados | ★★★★☆ |
-| **Infraestrutura e Banco de Dados** | Docker | ★★☆☆☆ |
-|  | Oracle Cloud e SQL Developer | ★★☆☆☆ |
-|  | Scheduled tasks | ★★☆☆☆ |
-| **DevOps e documentação de processos** | DevOps | ★★★☆☆ |
-|  | Confluence | ★★★☆☆ |
-|  | Documentação de processos | ★★★★☆ |
-|  | Git e GitHub | ★★★☆☆ |
+##### Vue.js 3 e TypeScript
 
-<details>
-<summary>Como desenvolvi cada área</summary>
+O label geral, os cards e o mapa mostravam a mesma situação de formas diferentes. Centralizei o estado no composable `useTrafficStatus`, para que essas informações mudassem juntas e não houvesse duas regras divergentes.
 
-**Vue.js 3 e TypeScript**
-Compartilhar o estado do trânsito entre o dashboard e o mapa me levou a usar composables para centralizar a lógica com uma única fonte da verdade.
+O label resume o status predominante para uma leitura rápida; os cards mostram a pontuação por zona para quem precisa comparar as regiões.
 
-**Java e Spring Boot**
-O endpoint de piores ruas me obrigou a pensar na resposta como um contrato: uma rua por região, já classificada por severidade, para manter o frontend simples e reativo.
+**Competências desenvolvidas:**
 
-**Visualização de dados**
-Transformar decisões de produto sobre recortes temporais em visualizações fiéis ao Figma foi um exercício de unir dado e design.
+- Vue.js 3 (★★★☆☆)
+- TypeScript (★★★☆☆)
+- Composables e reatividade (★★★☆☆)
+- Componentes de dashboard (cards e labels dinâmicos) (★★★☆☆)
 
-**Infraestrutura e Banco de Dados**
-Ajudar na configuração do banco em nuvem e no pipeline de coleta mostrou como os dados chegam ao sistema antes de qualquer tela.
+##### Java e Spring Boot
 
-**DevOps e documentação de processos**
-Transformar os critérios de um sistema bem atendido em DevOps em uma página do Confluence deu ao time um combinado claro do que cobrir e como acompanhar.
+O operador precisava saber quais vias exigiam atenção primeiro. Implementei a classificação no `LevelService` e a expus em `GET /worst`, retornando uma rua por região conforme a severidade.
 
-</details>
+Mantive a regra no service para que o frontend recebesse o resultado já classificado e se concentrasse em apresentar o alerta.
+
+**Competências desenvolvidas:**
+
+- Java (★★★★☆)
+- Spring Boot (★★★☆☆)
+- APIs REST (★★★☆☆)
+- Regras de negócio na camada de service (★★★☆☆)
+
+##### Visualização de dados
+
+Um valor isolado não mostra se o trânsito está melhor ou pior que o normal. Por isso, construí o desempenho por hora e a comparação semanal de velocidade com Chart.js e vue-chartjs.
+
+Segui o design do Figma para que os recortes combinados no protótipo aparecessem na interface e o operador pudesse comparar os períodos.
+
+**Competências desenvolvidas:**
+
+- Chart.js e vue-chartjs (★★★☆☆)
+- Visualização de dados (★★★★☆)
+
+##### Infraestrutura e Banco de Dados
+
+As telas dependiam da coleta e do armazenamento dos dados de trânsito. Ajudei a configurar o banco em nuvem e o pipeline de coleta para entender como a informação chegava até o painel e onde a interface dependia desse processo.
+
+**Competências desenvolvidas:**
+
+- Docker (★★☆☆☆)
+- Oracle Cloud e SQL Developer (★★☆☆☆)
+- Scheduled tasks (★★☆☆☆)
+
+##### DevOps e documentação de processos
+
+O time precisava de um combinado sobre o que cobrir antes de considerar o projeto pronto. Organizei no Confluence os critérios de DevOps e a forma de trabalho, para transformar práticas soltas em uma referência que todos pudessem consultar.
+
+**Competências desenvolvidas:**
+
+- DevOps (★★★☆☆)
+- Confluence (★★★☆☆)
+- Documentação de processos (★★★★☆)
+- Git e GitHub (★★★☆☆)
+
+---
 
 #### Soft Skills
 
-| Competência | Nível | Como apliquei |
-|---|:---:|---|
-| **Visão de produto** | ★★★★☆ | Participar da escolha dos indicadores me tirou do papel de quem apenas implementa. Passei a perguntar qual decisão cada métrica sustenta e se ela cabe no que podemos entregar. |
-| **Atenção a detalhes** | ★★★★☆ | Reproduzir o design do Figma com fidelidade e sugerir melhorias de responsividade e UI/UX fez parte do cuidado com a experiência de quem usa o sistema todo dia. |
+##### Visão de produto
+
+Havia dados disponíveis que não necessariamente mereciam uma tela. Participei da escolha dos indicadores perguntando qual ação cada um sustentaria e se cabia no que podíamos entregar, para evitar um painel cheio de números sem uso para o operador.
+
+**Nível:** ★★★★☆
 
 </details>
 
 <details>
   <summary><strong>2025-1 · Pontual</strong></summary>
 
-Em parceria com a empresa **Altave**, a equipe **Steam Ducks** desenvolveu um sistema web para monitoramento de funcionários terceirizados em áreas de manutenção. O sistema permite cadastrar empresas e profissionais com fotos, filtros completos, dashboard interativo e extração de relatórios de horas trabalhadas.
+<p align="justify">
 
-Atuei como **Scrum Master**, além de cuidar da cobertura de testes do backend.
+No primeiro semestre de 2025, desenvolvemos o **Pontual**, um sistema web de monitoramento de funcionários terceirizados em áreas de manutenção, criado em parceria com a empresa **Altave**. O projeto foi construído com Java e Spring Boot no backend e Vue.js no frontend, voltado ao acompanhamento de empresas, profissionais e jornadas.
+
+</p>
+
+<p align="justify">
+
+O desafio era acompanhar quem eram os profissionais terceirizados, a quais empresas pertenciam e quantas horas trabalhavam nas áreas de manutenção. A solução permite cadastrar empresas e profissionais com fotos, aplicar filtros completos, visualizar as informações em um dashboard interativo e extrair relatórios de horas trabalhadas.
+
+</p>
+
+<p align="justify">
+
+O projeto foi desenvolvido pela equipe **Steam Ducks**, com oito integrantes organizados em Scrum. Meu papel na equipe foi o de **Scrum Master**, cuidando também dos testes do backend.
+
+</p>
 
 <h1 align="center"> Pontual </h1>
 
@@ -509,54 +681,102 @@ Mantive o time atento a registrar prazos e bloqueios e a **pontuar os cards em c
 
 #### Hard Skills
 
-| Área | Competência | Nível |
-|---|---|:---:|
-| **Java, Spring Boot e Testes** | Java | ★★★☆☆ |
-|  | Spring Boot | ★★☆☆☆ |
-|  | JUnit e Mockito | ★★★☆☆ |
-|  | Swagger / documentação de API | ★★☆☆☆ |
-| **Ambiente de testes (H2)** | Banco H2 | ★★☆☆☆ |
-|  | Profiles do Spring | ★★☆☆☆ |
-|  | Testes de integração | ★★☆☆☆ |
-| **Gestão de sprints** | Jira | ★★★★☆ |
-|  | Scrum | ★★★★☆ |
-|  | Estimativa e acompanhamento de sprints | ★★★★☆ |
-|  | Refinamento de backlog | ★★★★☆ |
-|  | Estimativa colaborativa | ★★★★☆ |
-|  | Gestão de capacidade (slack) | ★★★★☆ |
-|  | Registro de decisões (ADR) | ★★★☆☆ |
-|  | Git e GitHub | ★★★☆☆ |
+##### Java, Spring Boot e Testes
 
-<details>
-<summary>Como desenvolvi cada área</summary>
+Além de atuar como Scrum Master, cuidei da cobertura de testes do backend. Escrevi testes com JUnit e Mockito para sete controllers, verificando o comportamento das APIs sem depender apenas de testes manuais.
 
-**Java, Spring Boot e Testes**
-Escrever testes com JUnit e Mockito para os sete controllers me fez enxergar o teste como parte do desenho da API.
+Também usei o Swagger para autenticar e testar as rotas. A documentação interativa permitia consultar o contrato da API sem montar cada requisição à mão.
 
-**Ambiente de testes (H2)**
-Configurar o H2 em memória com um profile separado deixou os testes rápidos e reproduzíveis.
+**Competências desenvolvidas:**
 
-**Gestão de sprints**
-Acompanhar a distribuição de pontos por membro me deu uma forma objetiva de antecipar riscos de entrega.
+- Java (★★★☆☆)
+- Spring Boot (★★☆☆☆)
+- JUnit e Mockito (★★★☆☆)
+- Swagger / documentação de API (★★☆☆☆)
 
-</details>
+##### Ambiente de testes (H2)
+
+Os testes locais precisavam de um ambiente que pudesse ser repetido. Configurei o H2 em memória com um profile separado, para executar os testes com rapidez e sem misturar essa configuração com a da aplicação.
+
+**Competências desenvolvidas:**
+
+- Banco H2 (★★☆☆☆)
+- Profiles do Spring (★★☆☆☆)
+- Testes de integração (★★☆☆☆)
+
+##### Gestão de sprints
+
+A equipe estava dividida por especialidade, e acompanhar apenas o total da sprint poderia esconder um bloqueio. Observei pontos e prazos no Jira e incentivei a estimativa em conjunto, porque quem desenvolve conhece a dificuldade do próprio trabalho.
+
+No refinamento, equipe e Product Owner discutiam o que era desejável e viável. Reservei uma folga de capacidade para dúvidas e melhorias e registrei decisões em ADRs, para que o motivo de cada escolha não se perdesse.
+
+**Competências desenvolvidas:**
+
+- Jira (★★★★☆)
+- Scrum (★★★★☆)
+- Estimativa e acompanhamento de sprints (★★★★☆)
+- Refinamento de backlog (★★★★☆)
+- Estimativa colaborativa (★★★★☆)
+- Gestão de capacidade (slack) (★★★★☆)
+- Registro de decisões (ADR) (★★★☆☆)
+- Git e GitHub (★★★☆☆)
+
+---
 
 #### Soft Skills
 
-| Competência | Nível | Como apliquei |
-|---|:---:|---|
-| **Liderança e coordenação** | ★★★★☆ | Conduzir dailies, plannings e retrospectivas me ensinou que liderar um time é manter todos olhando para a mesma direção e remover o que atrapalha. |
-| **Comunicação eficaz** | ★★★★☆ | Fui a interface constante com o Product Owner e stakeholders para alinhar expectativas e esclarecer requisitos. |
-| **Gestão de pessoas** | ★★★☆☆ | Perceber sinais de sobrecarga ou bloqueio exigiu conversar individualmente e redistribuir tarefas com cuidado. |
-| **Facilitação e melhoria contínua** | ★★★★☆ | Mapear bloqueios e manter retrospectivas em fluxo contínuo me ensinou que facilitar é transformar incômodo em ação, a cada ciclo. |
-| **Colaboração entre especialidades** | ★★★★☆ | Subgrupos de back e front com espaço para trocar experiência e visão de negócio mostraram que especialização e integração se reforçam. |
+##### Liderança e coordenação
+
+Os subgrupos de back-end e front-end avançavam em assuntos diferentes. Conduzi dailies, plannings e retrospectivas para tornar dependências e bloqueios visíveis ao time e alinhar o trabalho de cada parte.
+
+**Nível:** ★★★★☆
+
+##### Comunicação eficaz
+
+As validações dependiam da disponibilidade do cliente e do Product Owner. Mantive essa comunicação e registrei as datas disponíveis e as decisões de tecnologia, para o time saber quando poderia validar uma entrega e por que seguiu determinado caminho.
+
+**Nível:** ★★★★☆
+
+##### Gestão de pessoas
+
+Um problema nem sempre aparecia no andamento dos cards. Quando percebia sinais de sobrecarga ou bloqueio, conversava individualmente e redistribuía tarefas com cuidado, para tratar a dificuldade antes que ela comprometesse a entrega.
+
+**Nível:** ★★★☆☆
+
+##### Facilitação e melhoria contínua
+
+Registrei atas das retrospectivas e acompanhei os bloqueios apontados pelo time. A ideia era transformar cada problema em uma ação para o próximo ciclo, em vez de discutir novamente sem definir o que mudaria.
+
+**Nível:** ★★★★☆
+
+##### Colaboração entre especialidades
+
+A divisão em back-end e front-end dava profundidade a cada grupo, mas também podia criar isolamento. Abrimos espaço para trocas técnicas, de negócio e de experiência, para que uma área entendesse as necessidades da outra.
+
+**Nível:** ★★★★☆
 
 </details>
 
 <details>
   <summary><strong>2024-2 · Pacer</strong></summary>
 
-O projeto "Pacer" foi desenvolvido como uma aplicação desktop em JavaFX para apoiar o processo de avaliação acadêmica de alunos e equipes ao longo das sprints, pela equipe **Steam Ducks**, com os professores do curso como clientes (o CADI, cliente interno).
+<p align="justify">
+
+No segundo semestre de 2024, desenvolvemos o **Pacer**, uma aplicação desktop de avaliação acadêmica de alunos e equipes, tendo os professores do curso como clientes (o **CADI**, cliente interno). O projeto foi construído com Java e JavaFX, com os dados armazenados em MySQL, e foi o meu primeiro contato com programação orientada a objetos.
+
+</p>
+
+<p align="justify">
+
+O desafio era organizar a avaliação de alunos e equipes ao longo das sprints, respeitando os limites de pontos e os critérios acadêmicos. A solução permite cadastrar as sprints, inclusive em lote por arquivo CSV, carregar as equipes e registrar as avaliações, validando o saldo de pontos e as notas durante o preenchimento.
+
+</p>
+
+<p align="justify">
+
+O projeto foi desenvolvido pela equipe **Steam Ducks**, com nove integrantes organizados em Scrum. Meu papel na equipe foi o de **desenvolvedora**.
+
+</p>
 
 <h1 align="center"> PACER </h1>
 
@@ -607,75 +827,103 @@ Na tela de sprints, a necessidade era **montar o calendário do semestre sem tra
 <details>
 <summary><strong>Controllers e camadas</strong></summary>
 
-Foi aqui que entendi **controllers e camadas** em Java. Eu nunca tinha tido controle sobre camadas, e as declarações eram confusas. Separar o que é tela, o que é controle e o que é banco me deu noção de como o banco se comporta nas pastas e nas chamadas. Modelei as classes de domínio `notaAluno` e `notaSprint`, que foram a minha porta de entrada para pensar em objetos (cada nota com seu estado e suas regras) em vez de funções soltas, separando regra de negócio de layout (FXML), e usei um `styles.css` pelo recurso de *stylesheets* do JavaFX para padronizar o estilo de todas as telas. O ganho foi uma interface coerente sem repetir estilo em cada tela. E, à medida que passei a compreender melhor as camadas, consegui evitar chamadas redundantes entre elas. Configurei ainda o Maven com JavaFX, ControlsFX e JUnit, para o time executar e testar localmente.
+Foi aqui que entendi **controllers e camadas** em Java. Eu nunca tinha tido controle sobre camadas, e as declarações eram confusas. Separar o que é tela, o que é controle e o que é banco deixou claro como o banco se comporta nas pastas e nas chamadas. Modelei as classes de domínio `notaAluno` e `notaSprint`, que foram a minha porta de entrada para pensar em objetos (cada nota com seu estado e suas regras) em vez de funções soltas, separando regra de negócio de layout (FXML), e usei um `styles.css` pelo recurso de *stylesheets* do JavaFX para padronizar o estilo de todas as telas. O ganho foi uma interface coerente sem repetir estilo em cada tela. E, à medida que passei a compreender melhor as camadas, consegui evitar chamadas redundantes entre elas. Configurei ainda o Maven com JavaFX, ControlsFX e JUnit, para o time executar e testar localmente.
 
 </details>
 
 <details>
 <summary><strong>Experiência técnica</strong></summary>
 
-**Experiência técnica:** o projeto me deu o ciclo completo de uma aplicação em Java, da interface ao banco. Os dados persistiam em **MySQL**, acessado pelo driver JDBC, de modo que cada tela que eu construí terminava numa gravação ou leitura real, e não em dados de exemplo. Aprender POO fazendo isso me ensinou o que a teoria não mostra: onde uma classe deve parar, quem chama quem e por que uma chamada repetida custa caro. Essa base de classes, camadas e acesso a dados é a que sustentou o Spring Boot dos semestres seguintes.
+**Experiência técnica:** percorri no projeto o ciclo completo de uma aplicação em Java, da interface ao banco. Os dados persistiam em **MySQL**, acessado pelo driver JDBC, de modo que cada tela que eu construí terminava numa gravação ou leitura real, e não em dados de exemplo. Na prática, a POO trouxe questões que a teoria não resolve sozinha: onde uma classe deve parar, quem chama quem e por que uma chamada repetida custa caro. Essa base de classes, camadas e acesso a dados é a que sustentou o Spring Boot dos semestres seguintes.
 
 </details>
 
 #### Hard Skills
 
-| Área | Competência | Nível |
-|---|---|:---:|
-| **Java e JavaFX** | Java | ★★☆☆☆ |
-|  | JavaFX | ★★☆☆☆ |
-|  | Programação orientada a eventos | ★★☆☆☆ |
-|  | Estilização com stylesheets (styles.css) | ★★☆☆☆ |
-|  | DatePicker e popups modais | ★★☆☆☆ |
-| **Java e programação orientada a objetos** | Programação orientada a objetos | ★★☆☆☆ |
-|  | Classes de domínio e encapsulamento | ★★☆☆☆ |
-|  | JDBC e MySQL | ★★☆☆☆ |
-| **FXML e Arquitetura** | FXML | ★★☆☆☆ |
-|  | Separação de responsabilidades | ★★★☆☆ |
-|  | Modelagem de classes de domínio | ★★☆☆☆ |
-|  | Controllers e arquitetura em camadas | ★★☆☆☆ |
-| **Importação de dados e persistência** | Leitura de arquivos CSV | ★★☆☆☆ |
-|  | Integração com banco de dados | ★★☆☆☆ |
-|  | Cadastro em lote (bulk) | ★★☆☆☆ |
-| **Gerenciamento de dependências** | Maven | ★★☆☆☆ |
-|  | ControlsFX | ★☆☆☆☆ |
-|  | JUnit | ★☆☆☆☆ |
-|  | Git e GitHub | ★★☆☆☆ |
+##### Java e JavaFX
 
-<details>
-<summary>Como desenvolvi cada área</summary>
+Na avaliação entre colegas, cada pessoa tinha um saldo limitado de pontos. Usei listeners nos ComboBoxes para bloquear o excesso durante o preenchimento, porque descobrir o erro só ao enviar exigiria refazer a distribuição.
 
-**Java e JavaFX**
-Trabalhar com eventos, listeners e popups modais me ensinou como a interface reage e impede estados inválidos.
+Os popups e as mensagens explicavam o limite no momento em que a pessoa estava fazendo a avaliação.
 
-**Java e programação orientada a objetos**
-Meu primeiro contato com Java foi também com POO: pensar em classes, objetos e responsabilidades, e ligar tudo a um banco real.
+**Competências desenvolvidas:**
 
-**FXML e Arquitetura**
-Entender controllers e camadas me deu, pela primeira vez, controle sobre o caminho entre tela, regra e banco. Separar o layout declarativo da lógica deixou o código mais fácil de manter.
+- Java (★★☆☆☆)
+- JavaFX (★★☆☆☆)
+- Programação orientada a eventos (★★☆☆☆)
+- Estilização com stylesheets (styles.css) (★★☆☆☆)
+- DatePicker e popups modais (★★☆☆☆)
 
-**Importação de dados e persistência**
-Ler um CSV linha a linha, transformar cada linha em objeto e gravar no banco foi o primeiro contato com o caminho completo do dado, do arquivo até a tabela.
+##### Java e programação orientada a objetos
 
-**Gerenciamento de dependências**
-Configurar as dependências permitiu ao time executar e testar a aplicação localmente.
+O Pacer foi meu primeiro contato com Java e programação orientada a objetos. Criei as classes `notaAluno` e `notaSprint` para representar cada tipo de nota com seus próprios dados e regras.
 
-</details>
+As telas gravavam e liam dados no MySQL por JDBC, então precisei entender também onde cada responsabilidade ficava e quando uma chamada ao banco estava se repetindo.
 
-#### Soft Skills
+**Competências desenvolvidas:**
 
-| Competência | Nível | Como apliquei |
-|---|:---:|---|
-| **Atenção a regras de negócio** | ★★★☆☆ | Cada critério acadêmico virou uma validação concreta de limites e faixas de nota. |
-| **Pensamento em componentes** | ★★☆☆☆ | Os layouts dinâmicos (VBox/HBox) me levaram a projetar telas que se adaptam a diferentes cenários. |
-| **Experiência do usuário** | ★★☆☆☆ | Popups e mensagens contextuais existiam para reduzir dúvidas no momento da avaliação. |
+- Programação orientada a objetos (★★☆☆☆)
+- Classes de domínio e encapsulamento (★★☆☆☆)
+- JDBC e MySQL (★★☆☆☆)
+
+##### FXML e Arquitetura
+
+No começo, controllers e camadas eram confusos para mim. Separei a tela em FXML, o controle e o acesso ao banco para localizar melhor cada responsabilidade e evitar chamadas redundantes.
+
+Usei um `styles.css` compartilhado para manter o mesmo visual sem repetir o estilo em cada tela.
+
+**Competências desenvolvidas:**
+
+- FXML (★★☆☆☆)
+- Separação de responsabilidades (★★★☆☆)
+- Modelagem de classes de domínio (★★☆☆☆)
+- Controllers e arquitetura em camadas (★★☆☆☆)
+
+##### Importação de dados e persistência
+
+Cadastrar sprint por sprint seria um trabalho manual e repetitivo. Criei a importação em lote por CSV na `SprintList`, que lia o arquivo linha a linha, criava os objetos e integrava o resultado ao banco.
+
+Assim, uma única importação podia substituir vários cadastros individuais.
+
+**Competências desenvolvidas:**
+
+- Leitura de arquivos CSV (★★☆☆☆)
+- Integração com banco de dados (★★☆☆☆)
+- Cadastro em lote (bulk) (★★☆☆☆)
+
+##### Gerenciamento de dependências
+
+O time precisava executar e testar a aplicação localmente. Configurei o Maven com JavaFX, ControlsFX e JUnit para concentrar as dependências no projeto e facilitar que outras pessoas preparassem o mesmo ambiente.
+
+**Competências desenvolvidas:**
+
+- Maven (★★☆☆☆)
+- ControlsFX (★☆☆☆☆)
+- JUnit (★☆☆☆☆)
+- Git e GitHub (★★☆☆☆)
 
 </details>
 
 <details>
   <summary><strong>2024-1 · Scientific Calculator</strong></summary>
 
-O projeto "Scientific Calculator" foi desenvolvido durante o 1º semestre do curso como uma calculadora de terminal com amplo conjunto de operações matemáticas, pela equipe **Steam Ducks**, tendo os professores do curso como clientes (o CADI, cliente interno). Desenvolvida em VisualG nas duas primeiras sprints e reescrita em TypeScript nas duas últimas.
+<p align="justify">
+
+No primeiro semestre de 2024, desenvolvemos o **Scientific Calculator**, uma calculadora de terminal com um amplo conjunto de operações matemáticas, tendo os professores do curso como clientes (o **CADI**, cliente interno). O projeto foi desenvolvido em VisualG nas duas primeiras sprints e reescrito em TypeScript nas duas últimas.
+
+</p>
+
+<p align="justify">
+
+O desafio era reunir várias operações em um mesmo menu, respeitando as restrições do cliente, enquanto o time ainda aprendia a programar e a trabalhar em equipe. A solução é um programa de terminal em que cada operação foi implementada por um integrante e integrada ao menu, mantendo o comportamento na troca de linguagem.
+
+</p>
+
+<p align="justify">
+
+O projeto foi desenvolvido pela equipe **Steam Ducks**, com nove integrantes organizados em Scrum. Meu papel na equipe foi o de **desenvolvedora**.
+
+</p>
 
 <h1 align="center"> Scientific Calculator </h1>
 
@@ -733,38 +981,50 @@ Foi também onde o versionamento deixou de ser teoria. Passei a trabalhar com Gi
 
 #### Hard Skills
 
-| Área | Competência | Nível |
-|---|---|:---:|
-| **Lógica e VisualG** | Lógica de programação | ★★☆☆☆ |
-|  | VisualG | ★★☆☆☆ |
-|  | Estruturas de repetição e variáveis tipadas | ★★☆☆☆ |
-| **TypeScript** | TypeScript | ★☆☆☆☆ |
-|  | Funções tipadas | ★★☆☆☆ |
-|  | Entrada e saída em terminal | ★★☆☆☆ |
-| **Versionamento** | Git e GitHub | ★☆☆☆☆ |
-|  | Commits semânticos | ★★☆☆☆ |
+##### Lógica e VisualG
 
-<details>
-<summary>Como desenvolvi cada área</summary>
+Fiquei responsável pelo cálculo de juros compostos com uma restrição: não usar `Math.pow`. Em VisualG, acumulei o fator em um laço `para`, multiplicando a cada período.
 
-**Lógica e VisualG**
-Fazer a potenciação na mão, com um laço acumulando o fator, me mostrou como as estruturas de controle sustentam qualquer programa.
+Isso permitia explicar o cálculo passo a passo aos professores, que também avaliavam o projeto.
 
-**TypeScript**
-Reescrever a mesma lógica com tipagem estática e entrada via terminal me fez prestar atenção em legibilidade e organização.
+**Competências desenvolvidas:**
 
-**Versionamento**
-O versionamento virou parte da rotina com commits semânticos e padronização em inglês.
+- Lógica de programação (★★☆☆☆)
+- VisualG (★★☆☆☆)
+- Estruturas de repetição e variáveis tipadas (★★☆☆☆)
 
-</details>
+##### TypeScript
+
+Nas duas últimas sprints, a calculadora foi reescrita em TypeScript. Mantive a mesma regra com um laço `for`, para mudar a linguagem sem alterar o comportamento esperado.
+
+Tipei os valores, usei `prompt-sync` para a entrada e `.toFixed(2)` para apresentar o resultado financeiro com duas casas decimais.
+
+**Competências desenvolvidas:**
+
+- TypeScript (★☆☆☆☆)
+- Funções tipadas (★★☆☆☆)
+- Entrada e saída em terminal (★★☆☆☆)
+
+##### Versionamento
+
+Cada pessoa trabalhava em operações que precisavam entrar no mesmo menu. Passei a usar Git e GitHub em equipe, com commits semânticos e mensagens em inglês, para que o histórico deixasse claro o que cada mudança fazia.
+
+**Competências desenvolvidas:**
+
+- Git e GitHub (★☆☆☆☆)
+- Commits semânticos (★★☆☆☆)
+
+---
 
 #### Soft Skills
 
-| Competência | Nível | Como apliquei |
-|---|:---:|---|
-| **Atenção às restrições** | ★★☆☆☆ | Respeitar a regra de não usar `Math.pow` em ambas as fases fez parte de entregar o que o cliente pediu. |
-| **Consistência** | ★★☆☆☆ | Manter a mesma lógica nas duas linguagens exigiu disciplina para que a conversão fosse fiel. |
-| **Trabalho em equipe e método ágil** | ★★☆☆☆ | Era meu primeiro projeto em equipe, e a primeira dúvida foi simples: como cada pessoa fazia uma operação da calculadora e tudo ainda cabia no mesmo menu? O método ágil respondeu em ciclos curtos. A cada sprint entregávamos algo que funcionava, mostrávamos ao cliente e ajustávamos o rumo, em vez de descobrir os problemas só no final. Foi assim que aprendi que o time só anda junto com acordos claros, e por isso o versionamento com commits semânticos e padronização em inglês virou rotina do grupo. Quando precisamos trocar o VisualG pelo TypeScript, a mudança coube em duas sprints justamente porque ninguém tinha escondido trabalho no próprio canto. |
+##### Trabalho em equipe e método ágil
+
+Era meu primeiro projeto em equipe, e cada pessoa implementava uma operação que precisava funcionar com as demais. As sprints permitiam integrar partes funcionais, mostrar ao cliente e ajustar o rumo antes do final.
+
+Combinar o padrão de commits ajudava a acompanhar essas mudanças. A passagem de VisualG para TypeScript aconteceu nas duas últimas sprints, preservando as operações que já haviam sido definidas.
+
+**Nível:** ★★☆☆☆
 
 </details>
 
