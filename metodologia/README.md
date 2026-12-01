@@ -349,12 +349,7 @@ Isso aconteceu enquanto eu assumia o papel de Product Owner. Como ainda estávam
 </details>
 
 <details>
-<div align="justify">
-
-  
-
-</div>
-<summary><strong>2026-1 · SCA</strong></summary>
+  <summary><strong>2026-1 · SCA</strong></summary>
 
 <div align="justify">
 
@@ -573,12 +568,7 @@ Uma mudança no modelo de dados podia afetar a resposta da API e o que aparecia 
 </details>
 
 <details>
-<div align="justify">
-
-  
-
-</div>
-<summary><strong>2025-2 · Tráfegou</strong></summary>
+  <summary><strong>2025-2 · Tráfegou</strong></summary>
 
 <div align="justify">
 
@@ -802,12 +792,7 @@ Havia dados disponíveis que não necessariamente mereciam uma tela. Participei 
 </details>
 
 <details>
-<div align="justify">
-
-  
-
-</div>
-<summary><strong>2025-1 · Pontual</strong></summary>
+  <summary><strong>2025-1 · Pontual</strong></summary>
 
 <div align="justify">
 
@@ -1033,12 +1018,7 @@ A divisão em back-end e front-end dava profundidade a cada grupo, mas também p
 </details>
 
 <details>
-<div align="justify">
-
-  
-
-</div>
-<summary><strong>2024-2 · Pacer</strong></summary>
+  <summary><strong>2024-2 · Pacer</strong></summary>
 
 <div align="justify">
 
@@ -1225,12 +1205,7 @@ O time precisava executar e testar a aplicação localmente. Configurei o Maven 
 </details>
 
 <details>
-<div align="justify">
-
-  
-
-</div>
-<summary><strong>2024-1 · Scientific Calculator</strong></summary>
+  <summary><strong>2024-1 · Scientific Calculator</strong></summary>
 
 <div align="justify">
 
