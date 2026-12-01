@@ -166,17 +166,6 @@ Como o projeto tinha apenas três sprints, organizei o backlog por valor e dei a
 
 Também refinei as sprints seguintes enquanto o time executava a atual, para que histórias, critérios e dependências estivessem definidos antes de o desenvolvimento precisar deles.
 
-**Competências desenvolvidas:**
-
-- Product Owner (★★★★☆)
-- Engenharia de requisitos (★★★★☆)
-- Product Backlog e user stories (★★★★★)
-- Critérios de aceite, DoR e DoD (★★★★★)
-- Jira (★★★★★)
-- Priorização por valor (valor x esforço) (★★★★☆)
-- Sprint Goal e Product Goal (★★★★☆)
-- Entrega incremental em fatias verticais (★★★★☆)
-
 ##### Domínio de EDMS e documentos técnicos
 
 Para a Akaer, gestão documental envolve controle de revisão, aprovação formal e sigilo, além de guardar arquivos. Como PO, eu precisava entender essas regras para conseguir especificá-las ao time.
@@ -185,23 +174,11 @@ Estudei referências sobre GED e EDMS e um roteiro de implantação, passando po
 
 Depois validei o fluxo de revisão com o cliente, da elaboração à publicação, porque uma regra mal entendida poderia levar alguém a usar um documento desatualizado.
 
-**Competências desenvolvidas:**
-
-- EDMS/GED (★★★★☆)
-- Controle de revisão e fluxos de aprovação (★★★★☆)
-- Need-to-know e classificação de sigilo (★★★★☆)
-
 ##### Prototipação e design de interface
 
 Fiz no Figma os wireframes da navbar por perfil, da tabela de documentos, do painel do gestor e dos modais antes da implementação.
 
 A intenção era discutir telas e fluxos enquanto mudar ainda custava pouco. Por isso, o wireframe anexado fazia parte do critério de pronto dos cards de frontend, servindo de referência única para o time e o cliente.
-
-**Competências desenvolvidas:**
-
-- Figma (★★★★☆)
-- Wireframes e componentes (★★★★☆)
-- Design de fluxos por perfil (★★★★☆)
 
 ##### Perfis, permissões e controle de acesso
 
@@ -211,13 +188,6 @@ Registrei que o Autor não é um perfil separado: é o funcionário em relação
 
 Deixei explícito quem aprova o quê e permiti mais de um gestor por área, para a fila de aprovação não depender de uma única pessoa.
 
-**Competências desenvolvidas:**
-
-- Mapeamento de perfis (★★★★☆)
-- Níveis de sigilo e need-to-know (★★★★☆)
-- Fluxo de aprovação e revisão (★★★★☆)
-- Grupos de acesso por área e projeto (★★★★☆)
-
 ##### Experiência do usuário e acessos rápidos
 
 A métrica de sucesso era reduzir o tempo para encontrar um documento relevante, então avaliei as telas pensando no esforço de quem procura.
@@ -226,24 +196,11 @@ Mapeei a jornada por perfil, para cada pessoa ver o menu que usa, e pedi destaqu
 
 Priorizei ainda trechos destacados na busca, favoritos, histórico recente e notificações de novas versões, que encurtam o caminho até um documento já conhecido ou atualizado.
 
-**Competências desenvolvidas:**
-
-- Jornada por perfil (★★★★☆)
-- Acessos rápidos (favoritos, histórico, notificações) (★★★★☆)
-- Hierarquia visual de status (★★★★☆)
-- Priorização guiada por KPI (★★★★☆)
-
 ##### Classificação de documentos e IA
 
 O cliente exigia que o projeto fosse local e seguro, inclusive para projetos de escopo militar. Isso definiu a forma de usar IA: o treinamento da LLM para as categorizações precisava ser processado localmente, sem enviar o conteúdo dos documentos para serviços externos.
 
 A categorização acontece no upload, para que ninguém precise ajustar manualmente cada arquivo. Como uma classificação errada prejudica a busca, priorizei a entrega na Sprint 2 e coloquei o dicionário e a taxonomia homologados como pré-requisito nos cards.
-
-**Competências desenvolvidas:**
-
-- Taxonomia e classificação de documentos (★★★☆☆)
-- Pré-processamento textual (conceito) (★★★☆☆)
-- Critérios de qualidade para IA (★★★☆☆)
 
 ##### LGPD e segurança da informação
 
@@ -255,10 +212,14 @@ Como prevenir não elimina o risco, também alinhamos o plano de ação para cas
 
 **Competências desenvolvidas:**
 
-- LGPD (★★★★☆)
-- Segurança da informação (★★★★☆)
-- Auditoria e rastreabilidade (★★★★☆)
-- Modelagem de perfis e permissões (★★★★☆)
+- **Produto e requisitos** ★★★★☆: do problema do cliente às regras de negócio.
+- **Backlog e Jira** ★★★★★: histórias, critérios de aceite, DoR e DoD.
+- **Priorização e entregas** ★★★★☆: valor, KPI e meta por sprint.
+- **EDMS** ★★★★☆: controle de revisão e fluxo de aprovação.
+- **Perfis e sigilo** ★★★★☆: quem vê, edita e aprova cada documento.
+- **Figma e UX** ★★★★☆: wireframes e jornada por perfil.
+- **LGPD e segurança** ★★★★☆: privacidade, auditoria e plano para incidentes.
+- **Classificação com IA** ★★★☆☆: taxonomia e critérios de qualidade.
 
 ---
 
@@ -268,21 +229,15 @@ Como prevenir não elimina o risco, também alinhamos o plano de ação para cas
 
 Cliente e time enxergavam o EDMS de formas diferentes, e havia mais possibilidades do que cabia em três sprints. Usei roteiros de implantação e perguntas de validação para separar o que era necessário no MVP do que poderia vir depois, justificando a ordem pela dor que cada entrega resolvia.
 
-**Nível:** ★★★★☆
-
 ##### Comunicação com stakeholders
 
 Em cada sprint, levei ao cliente dúvidas que mudavam o comportamento do sistema, como o que fazer com uma revisão reprovada ou se a versão vigente continua visível durante uma nova aprovação.
 
 Apresentei alternativas e registrei as respostas como decisões, para o time não precisar supor uma regra durante o desenvolvimento.
 
-**Nível:** ★★★★★
-
 ##### Liderança por clareza
 
 Com um time de sete pessoas, uma definição ausente podia parar o trabalho de alguém. Mantive DoR, dependências, wireframes e matriz de riscos visíveis para que cada pessoa soubesse o que podia começar e o que ainda precisava ser resolvido.
-
-**Nível:** ★★★★★
 
 ##### Adaptação a um novo time
 
@@ -290,7 +245,12 @@ O Índice foi meu primeiro semestre na equipe Pragma, depois dos projetos com a 
 
 Isso aconteceu enquanto eu assumia o papel de Product Owner. Como ainda estávamos nos conhecendo, registrar prioridades, critérios e dependências ajudava a criar um entendimento comum sem depender de costumes que o grupo ainda não tinha.
 
-**Nível:** ★★★★☆
+**Competências desenvolvidas:**
+
+- **Negociação de escopo** ★★★★☆: o que entra no MVP e o que fica para depois.
+- **Comunicação com stakeholders** ★★★★★: validação de dúvidas e registro de decisões.
+- **Liderança por clareza** ★★★★★: dependências e riscos visíveis ao time.
+- **Adaptação a um novo time** ★★★★☆: acordos claros com pessoas novas.
 
 </details>
 
@@ -381,24 +341,11 @@ O SCA dependia da carga de 11 tipos de CSV, então um arquivo com problema podia
 
 Separei erros críticos de avisos operacionais para barrar dados ruins sem travar a carga inteira por um problema menor. Trabalhei com TDD para que cada regra de validação tivesse um teste que a protegesse nas mudanças seguintes.
 
-**Competências desenvolvidas:**
-
-- Python (★★★★☆)
-- Django REST Framework (★★★★☆)
-- Selectors e serializers (★★★★☆)
-- TDD com Pytest (★★★★☆)
-
 ##### Arquitetura de dados em camadas e PostgreSQL
 
 Os dados chegavam por arquivos e precisavam sustentar decisões sobre custos e materiais. Na arquitetura silver/gold, trabalhei o caminho entre o tratamento, a agregação e a exposição dessas informações.
 
 Usei filtros de período, rankings por impacto financeiro e custos consolidados por projeto, para que a análise partisse do mesmo dado que podia ser auditado.
-
-**Competências desenvolvidas:**
-
-- PostgreSQL (★★★★☆)
-- Arquitetura silver/gold (★★★★☆)
-- Consultas com filtros dinâmicos e agregações (★★★★☆)
 
 ##### Vue.js 3 e TypeScript no Front-end
 
@@ -406,24 +353,11 @@ Quem operava o sistema precisava saber o que tinha entrado, o que falhou e por q
 
 Criei serviços tipados para consumir as APIs e tratar erros, porque uma falha de rede não deveria deixar o operador sem entender o que aconteceu.
 
-**Competências desenvolvidas:**
-
-- Vue.js 3 (★★★★☆)
-- TypeScript (★★★★☆)
-- Serviços de API e tratamento de erros (★★★★☆)
-
 ##### Testes automatizados, Qualidade e DevOps
 
 Com regras de importação e cálculos que influenciavam a análise, testar apenas o caminho esperado não bastava. Usei Pytest e Vitest, com fixtures compartilhadas, para cobrir também campos nulos, falhas inesperadas e exceções de contrato.
 
 A integração com SonarCloud e o versionamento semântico no fluxo de CI/CD ajudavam a verificar as mudanças antes que se acumulassem.
-
-**Competências desenvolvidas:**
-
-- Pytest e Vitest (★★★★☆)
-- SonarCloud (★★★☆☆)
-- Docker (★★★☆☆)
-- Git e GitHub (★★★★☆)
 
 ##### Identidade visual
 
@@ -431,8 +365,22 @@ Importações, auditoria e dashboard nasceram como módulos diferentes, mas eram
 
 **Competências desenvolvidas:**
 
-- Identidade visual (★★★★☆)
-- Design de interface (★★★★☆)
+- **Python** ★★★★☆: escrevi a importação, a validação e o monitoramento no backend.
+- **Django REST Framework** ★★★★☆: expus as APIs consumidas pelo dashboard e pela auditoria.
+- **Selectors e serializers** ★★★★☆: separei a consulta dos dados do formato de resposta da API.
+- **TDD com Pytest** ★★★★☆: escrevi o teste antes de cada regra de validação.
+- **PostgreSQL** ★★★★☆: consultei os dados de custos e materiais.
+- **Arquitetura silver/gold** ★★★★☆: trabalhei o caminho do dado tratado até o dado pronto para análise.
+- **Consultas com filtros dinâmicos e agregações** ★★★★☆: montei filtros de período, rankings e custos por projeto.
+- **Vue.js 3** ★★★★☆: construí a tela de Auditoria.
+- **TypeScript** ★★★★☆: tipei os serviços que consomem as APIs.
+- **Serviços de API e tratamento de erros** ★★★★☆: mostrei ao operador o que aconteceu quando uma chamada falhava.
+- **Pytest e Vitest** ★★★★☆: testei backend e frontend, incluindo campos nulos e falhas.
+- **SonarCloud** ★★★☆☆: acompanhei a qualidade do código antes de acumular problemas.
+- **Docker** ★★★☆☆: usei no ambiente de execução do projeto.
+- **Git e GitHub** ★★★★☆: versionamento do código, com versão semântica ligada ao CI/CD.
+- **Identidade visual** ★★★★☆: defini cores, formas e linguagem do SCA.
+- **Design de interface** ★★★★☆: mantive importações, auditoria e dashboard com a mesma cara.
 
 ---
 
@@ -442,13 +390,14 @@ Importações, auditoria e dashboard nasceram como módulos diferentes, mas eram
 
 As funcionalidades de ingestão e auditoria passavam pelo banco, pela API e pela interface. Atuei nos dois repositórios e conduzi essas partes juntas, porque entregar só uma camada ainda não permitiria que o operador usasse a funcionalidade.
 
-**Nível:** ★★★★★
-
 ##### Visão sistêmica em camadas
 
 Uma mudança no modelo de dados podia afetar a resposta da API e o que aparecia nos gráficos. Acompanhei o caminho desde a ingestão até a tela para manter os contratos consistentes e identificar onde um problema começava.
 
-**Nível:** ★★★★★
+**Competências desenvolvidas:**
+
+- **Autonomia e entrega de ponta a ponta** ★★★★★: conduzir uma funcionalidade do banco à interface.
+- **Visão sistêmica em camadas** ★★★★★: prever como uma mudança no dado afeta API e gráficos.
 
 </details>
 
@@ -549,25 +498,11 @@ O label geral, os cards e o mapa mostravam a mesma situação de formas diferent
 
 O label resume o status predominante para uma leitura rápida; os cards mostram a pontuação por zona para quem precisa comparar as regiões.
 
-**Competências desenvolvidas:**
-
-- Vue.js 3 (★★★☆☆)
-- TypeScript (★★★☆☆)
-- Composables e reatividade (★★★☆☆)
-- Componentes de dashboard (cards e labels dinâmicos) (★★★☆☆)
-
 ##### Java e Spring Boot
 
 O operador precisava saber quais vias exigiam atenção primeiro. Implementei a classificação no `LevelService` e a expus em `GET /worst`, retornando uma rua por região conforme a severidade.
 
 Mantive a regra no service para que o frontend recebesse o resultado já classificado e se concentrasse em apresentar o alerta.
-
-**Competências desenvolvidas:**
-
-- Java (★★★★☆)
-- Spring Boot (★★★☆☆)
-- APIs REST (★★★☆☆)
-- Regras de negócio na camada de service (★★★☆☆)
 
 ##### Visualização de dados
 
@@ -575,20 +510,9 @@ Um valor isolado não mostra se o trânsito está melhor ou pior que o normal. P
 
 Segui o design do Figma para que os recortes combinados no protótipo aparecessem na interface e o operador pudesse comparar os períodos.
 
-**Competências desenvolvidas:**
-
-- Chart.js e vue-chartjs (★★★☆☆)
-- Visualização de dados (★★★★☆)
-
 ##### Infraestrutura e Banco de Dados
 
 As telas dependiam da coleta e do armazenamento dos dados de trânsito. Ajudei a configurar o banco em nuvem e o pipeline de coleta para entender como a informação chegava até o painel e onde a interface dependia desse processo.
-
-**Competências desenvolvidas:**
-
-- Docker (★★☆☆☆)
-- Oracle Cloud e SQL Developer (★★☆☆☆)
-- Scheduled tasks (★★☆☆☆)
 
 ##### DevOps e documentação de processos
 
@@ -596,10 +520,23 @@ O time precisava de um combinado sobre o que cobrir antes de considerar o projet
 
 **Competências desenvolvidas:**
 
-- DevOps (★★★☆☆)
-- Confluence (★★★☆☆)
-- Documentação de processos (★★★★☆)
-- Git e GitHub (★★★☆☆)
+- **Vue.js 3** ★★★☆☆: criei componentes do menu, dos cards e dos alertas.
+- **TypeScript** ★★★☆☆: tipei a lógica compartilhada do frontend.
+- **Composables e reatividade** ★★★☆☆: compartilhei o estado do trânsito entre dashboard e mapa.
+- **Componentes de dashboard (cards e labels dinâmicos)** ★★★☆☆: mostrei o status geral e a nota de cada zona.
+- **Java** ★★★★☆: escrevi a lógica das piores ruas.
+- **Spring Boot** ★★★☆☆: montei o backend do endpoint de vias críticas.
+- **APIs REST** ★★★☆☆: entreguei o `GET /worst` consumido pelo frontend.
+- **Regras de negócio na camada de service** ★★★☆☆: deixei o ranqueamento no `LevelService`.
+- **Chart.js e vue-chartjs** ★★★☆☆: construí os gráficos por hora e por semana.
+- **Visualização de dados** ★★★★☆: mostrei se o trânsito estava melhor ou pior que o normal.
+- **Docker** ★★☆☆☆: ajudei a preparar o ambiente de execução.
+- **Oracle Cloud e SQL Developer** ★★☆☆☆: ajudei a configurar e consultar o banco em nuvem.
+- **Scheduled tasks** ★★☆☆☆: ajudei no pipeline que coleta os dados periodicamente.
+- **DevOps** ★★★☆☆: organizei os critérios que o time precisava cobrir.
+- **Confluence** ★★★☆☆: registrei o acordo de trabalho para consulta do time.
+- **Documentação de processos** ★★★★☆: transformei práticas soltas em um acordo combinado.
+- **Git e GitHub** ★★★☆☆: versionamento e integração do trabalho do time.
 
 ---
 
@@ -609,7 +546,9 @@ O time precisava de um combinado sobre o que cobrir antes de considerar o projet
 
 Havia dados disponíveis que não necessariamente mereciam uma tela. Participei da escolha dos indicadores perguntando qual ação cada um sustentaria e se cabia no que podíamos entregar, para evitar um painel cheio de números sem uso para o operador.
 
-**Nível:** ★★★★☆
+**Competências desenvolvidas:**
+
+- **Visão de produto** ★★★★☆: perguntar qual decisão cada métrica sustenta.
 
 </details>
 
@@ -701,22 +640,9 @@ Além de atuar como Scrum Master, cuidei da cobertura de testes do backend. Escr
 
 Também usei o Swagger para autenticar e testar as rotas. A documentação interativa permitia consultar o contrato da API sem montar cada requisição à mão.
 
-**Competências desenvolvidas:**
-
-- Java (★★★☆☆)
-- Spring Boot (★★☆☆☆)
-- JUnit e Mockito (★★★☆☆)
-- Swagger / documentação de API (★★☆☆☆)
-
 ##### Ambiente de testes (H2)
 
 Os testes locais precisavam de um ambiente que pudesse ser repetido. Configurei o H2 em memória com um profile separado, para executar os testes com rapidez e sem misturar essa configuração com a da aplicação.
-
-**Competências desenvolvidas:**
-
-- Banco H2 (★★☆☆☆)
-- Profiles do Spring (★★☆☆☆)
-- Testes de integração (★★☆☆☆)
 
 ##### Gestão de sprints
 
@@ -726,14 +652,21 @@ No refinamento, equipe e Product Owner discutiam o que era desejável e viável.
 
 **Competências desenvolvidas:**
 
-- Jira (★★★★☆)
-- Scrum (★★★★☆)
-- Estimativa e acompanhamento de sprints (★★★★☆)
-- Refinamento de backlog (★★★★☆)
-- Estimativa colaborativa (★★★★☆)
-- Gestão de capacidade (slack) (★★★★☆)
-- Registro de decisões (ADR) (★★★☆☆)
-- Git e GitHub (★★★☆☆)
+- **Java** ★★★☆☆: escrevi os testes do backend.
+- **Spring Boot** ★★☆☆☆: testei os controllers da aplicação.
+- **JUnit e Mockito** ★★★☆☆: testei sete controllers isolando as dependências.
+- **Swagger / documentação de API** ★★☆☆☆: primeiro contato para consultar e testar as rotas com autenticação.
+- **Banco H2** ★★☆☆☆: banco para testar localmente.
+- **Profiles do Spring** ★★☆☆☆: separei a configuração de teste das demais.
+- **Testes de integração** ★★☆☆☆: rodei testes reproduzíveis com o banco de teste.
+- **Jira** ★★★★☆: acompanhei a distribuição de pontos e os riscos de entrega.
+- **Scrum** ★★★★☆: conduzi dailies, plannings e retrospectivas.
+- **Estimativa e acompanhamento de sprints** ★★★★☆: comparei o planejado com a capacidade do time.
+- **Refinamento de backlog** ★★★★☆: guiei a divisão das user stories entre o time e o PO.
+- **Estimativa colaborativa** ★★★★☆: o time pontuou os cards em conjunto.
+- **Gestão de capacidade (slack)** ★★★★☆: reservei folga para dúvidas e melhorias.
+- **Registro de decisões (ADR)** ★★★☆☆: registrei decisões de tecnologia com contexto e alternativas.
+- **Git e GitHub** ★★★☆☆: versionamento e code review com o time.
 
 ---
 
@@ -743,31 +676,29 @@ No refinamento, equipe e Product Owner discutiam o que era desejável e viável.
 
 Os subgrupos de back-end e front-end avançavam em assuntos diferentes. Conduzi dailies, plannings e retrospectivas para tornar dependências e bloqueios visíveis ao time e alinhar o trabalho de cada parte.
 
-**Nível:** ★★★★☆
-
 ##### Comunicação eficaz
 
 As validações dependiam da disponibilidade do cliente e do Product Owner. Mantive essa comunicação e registrei as datas disponíveis e as decisões de tecnologia, para o time saber quando poderia validar uma entrega e por que seguiu determinado caminho.
-
-**Nível:** ★★★★☆
 
 ##### Gestão de pessoas
 
 Um problema nem sempre aparecia no andamento dos cards. Quando percebia sinais de sobrecarga ou bloqueio, conversava individualmente e redistribuía tarefas com cuidado, para tratar a dificuldade antes que ela comprometesse a entrega.
 
-**Nível:** ★★★☆☆
-
 ##### Facilitação e melhoria contínua
 
 Registrei atas das retrospectivas e acompanhei os bloqueios apontados pelo time. A ideia era transformar cada problema em uma ação para o próximo ciclo, em vez de discutir novamente sem definir o que mudaria.
-
-**Nível:** ★★★★☆
 
 ##### Colaboração entre especialidades
 
 A divisão em back-end e front-end dava profundidade a cada grupo, mas também podia criar isolamento. Abrimos espaço para trocas técnicas, de negócio e de experiência, para que uma área entendesse as necessidades da outra.
 
-**Nível:** ★★★★☆
+**Competências desenvolvidas:**
+
+- **Liderança e coordenação** ★★★★☆: conduzir as cerimônias e remover o que atrapalha.
+- **Comunicação eficaz** ★★★★☆: alinhar expectativas entre time, PO e stakeholders.
+- **Gestão de pessoas** ★★★☆☆: notar sobrecarga e redistribuir tarefas.
+- **Facilitação e melhoria contínua** ★★★★☆: transformar incômodos em ação a cada ciclo.
+- **Colaboração entre especialidades** ★★★★☆: promover trocas entre os subgrupos de back e front.
 
 </details>
 
@@ -860,25 +791,11 @@ Na avaliação entre colegas, cada pessoa tinha um saldo limitado de pontos. Use
 
 Os popups e as mensagens explicavam o limite no momento em que a pessoa estava fazendo a avaliação.
 
-**Competências desenvolvidas:**
-
-- Java (★★☆☆☆)
-- JavaFX (★★☆☆☆)
-- Programação orientada a eventos (★★☆☆☆)
-- Estilização com stylesheets (styles.css) (★★☆☆☆)
-- DatePicker e popups modais (★★☆☆☆)
-
 ##### Java e programação orientada a objetos
 
 O Pacer foi meu primeiro contato com Java e programação orientada a objetos. Criei as classes `notaAluno` e `notaSprint` para representar cada tipo de nota com seus próprios dados e regras.
 
 As telas gravavam e liam dados no MySQL por JDBC, então precisei entender também onde cada responsabilidade ficava e quando uma chamada ao banco estava se repetindo.
-
-**Competências desenvolvidas:**
-
-- Programação orientada a objetos (★★☆☆☆)
-- Classes de domínio e encapsulamento (★★☆☆☆)
-- JDBC e MySQL (★★☆☆☆)
 
 ##### FXML e Arquitetura
 
@@ -886,24 +803,11 @@ No começo, controllers e camadas eram confusos para mim. Separei a tela em FXML
 
 Usei um `styles.css` compartilhado para manter o mesmo visual sem repetir o estilo em cada tela.
 
-**Competências desenvolvidas:**
-
-- FXML (★★☆☆☆)
-- Separação de responsabilidades (★★★☆☆)
-- Modelagem de classes de domínio (★★☆☆☆)
-- Controllers e arquitetura em camadas (★★☆☆☆)
-
 ##### Importação de dados e persistência
 
 Cadastrar sprint por sprint seria um trabalho manual e repetitivo. Criei a importação em lote por CSV na `SprintList`, que lia o arquivo linha a linha, criava os objetos e integrava o resultado ao banco.
 
 Assim, uma única importação podia substituir vários cadastros individuais.
-
-**Competências desenvolvidas:**
-
-- Leitura de arquivos CSV (★★☆☆☆)
-- Integração com banco de dados (★★☆☆☆)
-- Cadastro em lote (bulk) (★★☆☆☆)
 
 ##### Gerenciamento de dependências
 
@@ -911,10 +815,25 @@ O time precisava executar e testar a aplicação localmente. Configurei o Maven 
 
 **Competências desenvolvidas:**
 
-- Maven (★★☆☆☆)
-- ControlsFX (★☆☆☆☆)
-- JUnit (★☆☆☆☆)
-- Git e GitHub (★★☆☆☆)
+- **Java** ★★☆☆☆: primeiro sistema em Java.
+- **JavaFX** ★★☆☆☆: construí as telas de avaliação e de sprints.
+- **Programação orientada a eventos** ★★☆☆☆: listeners bloqueavam o excesso de pontos na hora.
+- **Estilização com stylesheets (styles.css)** ★★☆☆☆: padronizei o visual das telas em um só arquivo.
+- **DatePicker e popups modais** ★★☆☆☆: cadastro de sprint com datas de início e fim.
+- **Programação orientada a objetos** ★★☆☆☆: passei a pensar em classes e responsabilidades.
+- **Classes de domínio e encapsulamento** ★★☆☆☆: criei `notaAluno` e `notaSprint`.
+- **JDBC e MySQL** ★★☆☆☆: as telas gravavam e liam dados do banco.
+- **FXML** ★★☆☆☆: separei o layout da lógica.
+- **Separação de responsabilidades** ★★★☆☆: dividi tela, controle e acesso ao banco.
+- **Modelagem de classes de domínio** ★★☆☆☆: representei as notas como objetos.
+- **Controllers e arquitetura em camadas** ★★☆☆☆: entendi quem chama quem e evitei chamadas redundantes.
+- **Leitura de arquivos CSV** ★★☆☆☆: a `SprintList` lia o arquivo linha a linha.
+- **Integração com banco de dados** ★★☆☆☆: gravei as sprints importadas no banco.
+- **Cadastro em lote (bulk)** ★★☆☆☆: uma importação no lugar de vários cadastros.
+- **Maven** ★★☆☆☆: gerenciei as dependências para o time rodar o projeto.
+- **ControlsFX** ★☆☆☆☆: biblioteca de componentes de interface incluída no projeto.
+- **JUnit** ★☆☆☆☆: configurei a ferramenta de testes no projeto.
+- **Git e GitHub** ★★☆☆☆: versionamento do código em equipe.
 
 </details>
 
@@ -1001,23 +920,11 @@ Fiquei responsável pelo cálculo de juros compostos com uma restrição: não u
 
 Isso permitia explicar o cálculo passo a passo aos professores, que também avaliavam o projeto.
 
-**Competências desenvolvidas:**
-
-- Lógica de programação (★★☆☆☆)
-- VisualG (★★☆☆☆)
-- Estruturas de repetição e variáveis tipadas (★★☆☆☆)
-
 ##### TypeScript
 
 Nas duas últimas sprints, a calculadora foi reescrita em TypeScript. Mantive a mesma regra com um laço `for`, para mudar a linguagem sem alterar o comportamento esperado.
 
 Tipei os valores, usei `prompt-sync` para a entrada e `.toFixed(2)` para apresentar o resultado financeiro com duas casas decimais.
-
-**Competências desenvolvidas:**
-
-- TypeScript (★☆☆☆☆)
-- Funções tipadas (★★☆☆☆)
-- Entrada e saída em terminal (★★☆☆☆)
 
 ##### Versionamento
 
@@ -1025,8 +932,14 @@ Cada pessoa trabalhava em operações que precisavam entrar no mesmo menu. Passe
 
 **Competências desenvolvidas:**
 
-- Git e GitHub (★☆☆☆☆)
-- Commits semânticos (★★☆☆☆)
+- **Lógica de programação** ★★☆☆☆: montei o cálculo de juros compostos sem `Math.pow`.
+- **VisualG** ★★☆☆☆: escrevi o algoritmo nas duas primeiras sprints.
+- **Estruturas de repetição e variáveis tipadas** ★★☆☆☆: um laço `para` acumulava a potência.
+- **TypeScript** ★☆☆☆☆: reescrevi o cálculo nas duas últimas sprints.
+- **Funções tipadas** ★★☆☆☆: mantive a regra com tipos definidos.
+- **Entrada e saída em terminal** ★★☆☆☆: li valores com `prompt-sync` e exibi com duas casas decimais.
+- **Git e GitHub** ★☆☆☆☆: primeiro versionamento em equipe, ainda aprendendo os comandos.
+- **Commits semânticos** ★★☆☆☆: mensagens padronizadas em inglês dizendo o que mudou.
 
 ---
 
@@ -1038,7 +951,9 @@ Era meu primeiro projeto em equipe, e cada pessoa implementava uma operação qu
 
 Combinar o padrão de commits ajudava a acompanhar essas mudanças. A passagem de VisualG para TypeScript aconteceu nas duas últimas sprints, preservando as operações que já haviam sido definidas.
 
-**Nível:** ★★☆☆☆
+**Competências desenvolvidas:**
+
+- **Trabalho em equipe e método ágil** ★★☆☆☆: entregar em ciclos curtos com acordos claros entre o time.
 
 </details>
 
