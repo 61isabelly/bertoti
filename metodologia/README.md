@@ -61,19 +61,20 @@ O projeto foi desenvolvido pela equipe **Pragma**, com sete integrantes organiza
 
 <h1 align="center"> Índice </h1>
 
-<div align="center">
-  <img src="assets/indice.gif" alt="Apresentação animada do Índice" width="600">
-</div>
+<p align="center">
+  <img src="assets/indice.gif" alt="Apresentação do projeto" width="100%">
+</p>
 
-<div align="center">
-  <img src="assets/indice-busca.png" alt="Busca de documentos com filtros" width="49%">
-  <img src="assets/indice-cadastro.png" alt="Cadastro de documento" width="49%">
-</div>
-
-<div align="center">
-  <img src="assets/indice-painel-revisoes.png" alt="Painel de revisões pendentes" width="49%">
-  <img src="assets/indice-acesso-restrito.png" alt="Documento sigiloso com acesso restrito" width="49%">
-</div>
+<table>
+  <tr>
+    <td width="50%"><img src="assets/galeria/indice-busca.png" alt="Busca de documentos" width="100%"></td>
+    <td width="50%"><img src="assets/galeria/indice-cadastro.png" alt="Cadastro de documento" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/galeria/indice-painel-revisoes.png" alt="Painel de revisões" width="100%"></td>
+    <td width="50%"><img src="assets/galeria/indice-acesso-restrito.png" alt="Acesso restrito" width="100%"></td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/Pragma-Co/indice" target="_blank">
@@ -375,14 +376,16 @@ O projeto foi desenvolvido pela equipe **Steam Ducks**, com oito integrantes org
 
 <h1 align="center"> SCA </h1>
 
-<div align="center">
-  <img src="assets/sca.gif" alt="Apresentação animada do SCA" width="600">
-</div>
+<p align="center">
+  <img src="assets/sca.gif" alt="Apresentação do projeto" width="100%">
+</p>
 
-<div align="center">
-  <img src="assets/sca-login.png" alt="Tela de login do SCA" width="49%">
-  <img src="assets/sca-dashboard.png" alt="Dashboard de custos do SCA" width="49%">
-</div>
+<table>
+  <tr>
+    <td width="50%"><img src="assets/galeria/sca-login.png" alt="Login do SCA" width="100%"></td>
+    <td width="50%"><img src="assets/galeria/sca-dashboard.png" alt="Dashboard de custos" width="100%"></td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/Steam-Ducks/sca-server" target="_blank">
@@ -597,18 +600,20 @@ O projeto foi desenvolvido pela equipe **Steam Ducks**, com oito integrantes org
 
 <h1 align="center"> Tráfegou </h1>
 
-<div align="center">
-  <img src="assets/trafegou-apresentacao.gif" alt="Apresentação animada do Tráfegou" width="600">
-</div>
+<p align="center">
+  <img src="assets/trafegou-apresentacao.gif" alt="Apresentação do projeto" width="100%">
+</p>
 
-<div align="center">
-  <img src="assets/trafegou-gif1.gif" alt="Mapa de trânsito por região" width="600">
-</div>
-
-<div align="center">
-  <img src="assets/adminscreen-trafegou.jpeg" alt="Painel do administrador" width="49%">
-  <img src="assets/trafegou-indicadores.png" alt="Gráficos de velocidade" width="49%">
-</div>
+<table>
+  <tr>
+    <td width="50%"><img src="assets/galeria/login-trafegou.png" alt="Login do Tráfegou" width="100%"></td>
+    <td width="50%"><img src="assets/galeria/trafegou-gif1.gif" alt="Mapa de trânsito" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/galeria/adminscreen-trafegou.png" alt="Painel do administrador" width="100%"></td>
+    <td width="50%"><img src="assets/galeria/trafegou-indicadores.png" alt="Gráficos de velocidade" width="100%"></td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/Steam-Ducks/traffic-monitoring-system" target="_blank">
@@ -824,18 +829,19 @@ O projeto foi desenvolvido pela equipe **Steam Ducks**, com oito integrantes org
 
 <h1 align="center"> Pontual </h1>
 
-<div align="center">
-  <img src="assets/pontual-apresentacao.gif" alt="Apresentação animada do Pontual" width="600">
-</div>
+<p align="center">
+  <img src="assets/pontual-apresentacao.gif" alt="Apresentação do projeto" width="100%">
+</p>
 
-<div align="center">
-  <img src="assets/pontual.gif" alt="Demonstração do Pontual" width="600">
-</div>
-
-<div align="center">
-  <img src="assets/pontual-cadastro.gif" alt="Cadastro de funcionários" width="49%">
-  <img src="assets/pontual-espelho-ponto.gif" alt="Espelho de ponto" width="49%">
-</div>
+<table>
+  <tr>
+    <td width="50%"><img src="assets/pontual.gif" alt="Login do Pontual" width="100%"></td>
+    <td width="50%"><img src="assets/pontual-cadastro.gif" alt="Cadastro de funcionários" width="100%"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="assets/pontual-espelho-ponto.gif" alt="Espelho de ponto" width="50%"></td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/Steam-Ducks/point-system" target="_blank">
@@ -1054,10 +1060,12 @@ O projeto foi desenvolvido pela equipe **Steam Ducks**, com nove integrantes org
 
 <h1 align="center"> PACER </h1>
 
-<div align="center">
-  <img src="assets/recap-img1.jpeg" alt="Tela de login do Pacer" width="49%">
-  <img src="assets/recap-img2.jpeg" alt="Tela de avaliação do Pacer" width="49%">
-</div>
+<table>
+  <tr>
+    <td width="50%"><img src="assets/recap-img1.jpeg" alt="Login do Pacer" width="100%"></td>
+    <td width="50%"><img src="assets/recap-img2.jpeg" alt="Avaliação do Pacer" width="100%"></td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/Steam-Ducks/pacer-assessment-system" target="_blank">
@@ -1244,14 +1252,16 @@ O projeto foi desenvolvido pela equipe **Steam Ducks**, com nove integrantes org
 
 <h1 align="center"> Scientific Calculator </h1>
 
-<div align="center">
-  <img src="assets/calculadora-apresentacao.gif" alt="Apresentação animada da calculadora" width="600">
-</div>
+<p align="center">
+  <img src="assets/calculadora-apresentacao.gif" alt="Apresentação do projeto" width="100%">
+</p>
 
-<div align="center">
-  <img src="assets/sc-img2.jpeg" alt="Menu e divisão" width="300">
-  <img src="assets/sc-img1.jpeg" alt="Conversão de base" width="300">
-</div>
+<table>
+  <tr>
+    <td width="50%"><img src="assets/sc-img2.jpeg" alt="Menu e divisão" width="100%"></td>
+    <td width="50%"><img src="assets/sc-img1.jpeg" alt="Conversão de base" width="100%"></td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/Steam-Ducks/scientific-calculator">
